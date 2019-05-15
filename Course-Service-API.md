@@ -1,7 +1,8 @@
+# Course
 **REQUEST**
 
 /api/courses/<br>
-/api/courses/{courseId}
+/api/courses/_{courseId}_
 
 **RESPONSE**
 
@@ -33,10 +34,11 @@
 ```
 <hr>
 
+# Assignment
 **REQUEST**
 
-/api/courses/{courseId}/assignments/<br>
-/api/courses/{courseId}/assignments/{assignmentId}
+/api/courses/_{courseId}_/assignments/<br>
+/api/courses/_{courseId}_/assignments/_{assignmentId}_
 
 **RESPONSE**
 
@@ -58,9 +60,10 @@
 ```
 <hr>
 
+# Exercise
 **REQUEST**
 
-/api/courses/{courseId}/assignments/{assignmentId}/exercises/{id}
+/api/courses/_{courseId}_/assignments/_{assignmentId}_/exercises/_{exerciseId}_
 
 **RESPONSE**
 
@@ -70,19 +73,36 @@
     "type": "code",
     "language": "python",
     "question": "What is 1+1",
-    "private_files": {
-        "content": "Some content",
-        ""
-    },
-   "public_files": [
-        ...
+    "private_files": [
+       {
+            "id": "1a5b3035-cb31-493a-969f-6123e9d03344",
+            "filePath": "C:\\Users\\haeri\\Documents\\GitHub\\MasterProjekt\\Course-Service\\course_repositories\\mp-access\\course_structure\\assignment_01\\exercise_01\\private\\testSuite.py",
+            "fileName": "testSuite",
+            "fileExtension": "py",
+            "fileContent": "This is definitely a pythoon file",
+            "mediaType": false
+        }
     ],
-   "resource_files": [
-       ...
-    ],
-    "solution_files": [
-       ...
-    ]
+   "public_files": [],
+   "resource_files": [],
+   "solution_files": []
 }
 ```
+<hr>
 
+# File
+**REQUEST**
+
+/api/courses/_{courseId}_/assignments/_{assignmentId}_/exercises/_{exerciseId}_/files/_{fileId}_
+
+**RESPONSE**
+```json
+{
+    "id": "1a5b3035-cb31-493a-969f-6123e9d03344",
+    "filePath": "mp-access\\course_structure\\image.png",
+    "fileName": "testSuite",
+    "fileExtension": "py",
+    "fileContent": "",
+    "mediaType": true
+}
+```
