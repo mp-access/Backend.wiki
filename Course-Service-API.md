@@ -13,9 +13,21 @@
     "owner": "dr.prof@uzh.ch",
     "startDate": "2019-09-22T00:00:00.000+0000",
     "endDate": "2020-01-01T00:00:00.000+0000",
-    "assignmentids": [
-        "1b7d0fe5-ca08-4c3a-b6f6-c13daddc137b",
-        "4dc19445-f753-49af-b3ab-084e00fb10ad"
+    "assignments": [
+        {
+            "id": "c33cd07e-fe7d-4a5b-bc54-981bcb2a7055",
+            "title": "assignment1",
+            "description": "string manipulation lab",
+            "publishDate": "2001-12-15T00:00:00.000+0000",
+            "dueDate": "2001-05-11T00:00:00.000+0000",
+            "exercises": [
+                {
+                    "id": "a4097b1f-b476-4c63-9911-8efacc61f4ea",
+                    "type": "code",
+                    "language": "python"
+                }
+            ]
+        }
     ]
 }
 ```
@@ -30,14 +42,17 @@
 
 ```json
 {
-    "id": "31ee2054-cbbe-41bc-b5bf-98140cb46cb9",
-    "title": "Informatics 2",
-    "description": "Algodat + Modelling",
-    "publishDate": "2019-09-22T00:00:00.000+0000",
-    "dueDate": "2020-01-01T00:00:00.000+0000",
-    "exerciseids": [
-        "1b7d0fe5-ca08-4c3a-b6f6-c13daddc137b",
-        "4dc19445-f753-49af-b3ab-084e00fb10ad"
+    "id": "c33cd07e-fe7d-4a5b-bc54-981bcb2a7055",
+    "title": "assignment1",
+    "description": "string manipulation lab",
+    "publishDate": "2001-12-15T00:00:00.000+0000",
+    "dueDate": "2001-05-11T00:00:00.000+0000",
+    "exercises": [
+        {
+            "id": "a4097b1f-b476-4c63-9911-8efacc61f4ea",
+            "type": "code",
+            "language": "python"
+        }
     ]
 }
 ```
