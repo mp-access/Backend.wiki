@@ -1,3 +1,4 @@
 - [Home](https://github.com/mp-access/Course-Service/wiki)
 - Concepts
+   - [Course Service API](https://github.com/mp-access/Course-Service/wiki/Course-Service-API)
    - [Job Engine (JOBE)](https://github.com/mp-access/Course-Service/wiki/Job-Engine-(JOBE))
