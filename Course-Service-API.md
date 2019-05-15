@@ -1,6 +1,6 @@
 **REQUEST**
 
-/api/courses/
+/api/courses/<br>
 /api/courses/{courseId}
 
 **RESPONSE**
@@ -23,7 +23,7 @@
 
 **REQUEST**
 
-/api/courses/{courseId}/assignments/
+/api/courses/{courseId}/assignments/<br>
 /api/courses/{courseId}/assignments/{assignmentId}
 
 **RESPONSE**
