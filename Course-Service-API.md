@@ -76,10 +76,10 @@
     "private_files": [
        {
             "id": "1a5b3035-cb31-493a-969f-6123e9d03344",
-            "filePath": "C:\\Users\\haeri\\Documents\\GitHub\\MasterProjekt\\Course-Service\\course_repositories\\mp-access\\course_structure\\assignment_01\\exercise_01\\private\\testSuite.py",
-            "fileName": "testSuite",
-            "fileExtension": "py",
-            "fileContent": "This is definitely a pythoon file",
+            "path": "\\testSuite.py",
+            "name": "testSuite",
+            "extension": "py",
+            "content": "This is definitely a pythoon file",
             "mediaType": false
         }
     ],
@@ -99,10 +99,10 @@
 ```json
 {
     "id": "1a5b3035-cb31-493a-969f-6123e9d03344",
-    "filePath": "mp-access\\course_structure\\image.png",
-    "fileName": "testSuite",
-    "fileExtension": "py",
-    "fileContent": "",
+    "path": "\\image.png",
+    "name": "testSuite",
+    "extension": "py",
+    "content": "",
     "mediaType": true
 }
 ```
