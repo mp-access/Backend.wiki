@@ -75,7 +75,7 @@ VORSCHLAG: Wie wäre es wenn wir nur `/api/assignments/_{assignmentId}_` machen 
     "type": "code",
     "language": "python",
     "question": "What is 1+1",
-    "private_files": [
+    "public_files": [
        {
             "id": "1a5b3035-cb31-493a-969f-6123e9d03344",
             "path": "\\testSuite.py",
@@ -85,9 +85,7 @@ VORSCHLAG: Wie wäre es wenn wir nur `/api/assignments/_{assignmentId}_` machen 
             "mediaType": false
         }
     ],
-   "public_files": [],
-   "resource_files": [],
-   "solution_files": []
+   "resource_files": []
 }
 ```
 <hr>
