@@ -40,6 +40,8 @@
 /api/courses/_{courseId}_/assignments/<br>
 /api/courses/_{courseId}_/assignments/_{assignmentId}_
 
+VORSCHLAG: Wie wäre es wenn wir nur `/api/assignments/_{assignmentId}_` machen würden?
+
 **RESPONSE**
 
 ```json
