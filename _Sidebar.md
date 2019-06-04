@@ -2,3 +2,4 @@
 - Concepts
    - [Course Service API](https://github.com/mp-access/Course-Service/wiki/Course-Service-API)
    - [Job Engine (JOBE)](https://github.com/mp-access/Course-Service/wiki/Job-Engine-(JOBE))
+   - [Pub-Sub Mongo Style](https://github.com/mp-access/Course-Service/wiki/Publish-Subscribe-Mongo-Style)
