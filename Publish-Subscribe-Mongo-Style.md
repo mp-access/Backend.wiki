@@ -1,4 +1,4 @@
 - [Publish-Subscribe with tailable cursors on capped collections (node.js impl)](https://www.mongodb.com/blog/post/pubsub-with-mongodb)
 - [Pro/Cons capped collections for mongo message queues](https://www.slideshare.net/mongodb/mongodb-as-message-queue)
 - [Super old mongo message queue impl in java](https://github.com/gaillard/mongo-queue-java/blob/master/src/main/java/gaillard/mongo/Queue.java)
-- [Spuper old mongo queue with capped collections impl in c#](https://www.captaincodeman.com/2011/05/28/simple-service-bus-message-queue-mongodb)
+- [Super old mongo queue with capped collections impl in c#](https://www.captaincodeman.com/2011/05/28/simple-service-bus-message-queue-mongodb)
