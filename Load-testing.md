@@ -7,9 +7,9 @@ A "Informatics I" course is about 400-500 students so we should plan for around 
 # Components under test
 The system is comprised of 4 major components:
 1. Identity Provider (Keycloak): this component is responsible of allowing users to login and changing
-2. Corse service API
+2. Course service API
 3. Student API
-4. Student Submission evaluation API and in particular code execution
+4. Evaluation API and in particular code execution
 
 ## Possible bottlenecks
 For each component we try to identify the possible bottlenecks performance-wise which might hurt availability and QoS
@@ -35,4 +35,15 @@ Scenarios 1 and 2 are likely to happen with many concurrent users and should be 
 Scenario 3 is a one-off event which should not impact performance.
 
 ### Student API
+1. Exercise submission
+2. Fetching a previous submission/submission reloading
+3. Viewing results
+
+both scenarios could happen with many users concurrently and require the DB which might bottleneck the API. However the queries are on the simpler side so it should not pose a problem. This should be tested just to be safe.
+
+### Evaluation API (Subcomponent of Student API at the moment)
+The heavyweight component in our system. Of the 5 exercise-types present at the moment, `code` and `codeSnippet` exercises require spinning up a sandboxed system for evaluation which is a very heavy operation. This should definitely be tested under the load of many users concurrently. Testing many users submitting code exercises should give us an upper bound for the Evaluation API.
+Depending on time we can test the other exercise types as well.
+
+## Load Test Scenarios
 
