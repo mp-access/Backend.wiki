@@ -4,3 +4,4 @@
    - [Job Engine (JOBE)](https://github.com/mp-access/Course-Service/wiki/Job-Engine-(JOBE))
    - [Pub-Sub Mongo Style](https://github.com/mp-access/Course-Service/wiki/Publish-Subscribe-Mongo-Style)
    - [Fragebogen Course Author](https://github.com/mp-access/Course-Service/wiki/Course-Config-User-Study)
+   - [Release (Preparation) Tasks]
