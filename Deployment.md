@@ -1,0 +1,35 @@
+Check for updates
+```
+apt update & apt upgrade
+```
+
+**Assuming git & docker is installed**
+
+Pull [mp-access/Infrastructure](https://github.com/mp-access/Infrastructure) repo
+
+```
+git clone https://github.com/mp-access/Infrastructure.git
+```
+
+Add `.env` file with env variables inside cloned `Infrastructure` repo
+
+
+Add TLS certs for frontend
+
+
+Add docker certs for mutual auth
+Add files under `/etc/docker/`
+```
+ca.pem
+cert.pem
+key.pem
+```
+
+TODO: Replace keycloak-prod.json with correct values for environment
+
+TODO: Configure keycloak for new environment
+
+Start containers
+```
+docker-compose up -d
+```
