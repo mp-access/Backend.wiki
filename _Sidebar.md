@@ -4,4 +4,6 @@
    - [Job Engine (JOBE)](https://github.com/mp-access/Course-Service/wiki/Job-Engine-(JOBE))
    - [Pub-Sub Mongo Style](https://github.com/mp-access/Course-Service/wiki/Publish-Subscribe-Mongo-Style)
    - [Fragebogen Course Author](https://github.com/mp-access/Course-Service/wiki/Course-Config-User-Study)
+   - [Private repositories](https://github.com/mp-access/Course-Service/wiki/Setting-up-a-private-repository)
+   - [Securing docker daemon](https://github.com/mp-access/Course-Service/wiki/Securing-remote-docker-daemon)
    - [Release (Preparation) Tasks](https://github.com/mp-access/Course-Service/wiki/Release-Preparation)
