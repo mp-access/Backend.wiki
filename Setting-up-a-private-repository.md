@@ -1,0 +1,19 @@
+## On the backend
+Create an RSA key pair with:
+ssh-keygen -t rsa -m PEM -C "access@ifi.uzh.ch"
+Call the key id_gitlab
+
+Put the private key in the folder `/root/access/infrastructure/.ssh`
+
+Add url as git@gitlab.com:<private-repo>.git to repositories.json
+
+Make sure ~./ssh/config include the following:
+
+Host gitlab.com
+  AddKeysToAgent yes
+  UseKeychain yes
+  IdentityFile ~/.ssh/id_gitlab
+
+## On Gitlab
+From private repository on Gitlab:
+Settings -> Repository -> Deploy Keys (collapse) -> Give a title to the key and paste contents of id_gitlab.pub
