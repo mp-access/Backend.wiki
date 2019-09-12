@@ -3,6 +3,11 @@ Check for updates
 apt update & apt upgrade
 ```
 
+If got sh instead of bash
+```
+/bin/bash
+```
+
 **Assuming git & docker is installed**
 
 Pull [mp-access/Infrastructure](https://github.com/mp-access/Infrastructure) repo
