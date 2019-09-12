@@ -18,7 +18,7 @@ git clone https://github.com/mp-access/Infrastructure.git
 
 Add `.env` file with env variables inside cloned `Infrastructure` repo
 
-Add `nginx-logs` folder
+Add `nginx-logs` folder inside `Infrastructure` folder
 
 Add TLS certs for frontend
 
