@@ -10,7 +10,7 @@ Put the private key in the folder
 /root/access/infrastructure/.ssh
 ```
 
-Add url to `repositories.json` as
+Add url to `repositories.json` as (see https://github.com/mp-access/Course-Service/wiki/Adding-a-new-repository)
 ```
 git@gitlab.com:<private-repo>.git
 ```
