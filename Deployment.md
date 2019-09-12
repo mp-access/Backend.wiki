@@ -31,6 +31,12 @@ cert.pem
 key.pem
 ```
 
+Add `.ssh` folder with ssh keys and config for private repos (see [Private repositories](https://github.com/mp-access/Course-Service/wiki/Setting-up-a-private-repository))
+```
+mkdir ./.ssh
+```
+
+
 TODO: Replace keycloak-prod.json with correct values for environment
 
 TODO: Configure keycloak for new environment
