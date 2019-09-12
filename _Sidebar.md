@@ -5,5 +5,5 @@
    - [Pub-Sub Mongo Style](https://github.com/mp-access/Course-Service/wiki/Publish-Subscribe-Mongo-Style)
    - [Fragebogen Course Author](https://github.com/mp-access/Course-Service/wiki/Course-Config-User-Study)
    - [Private repositories](https://github.com/mp-access/Course-Service/wiki/Setting-up-a-private-repository)
-   - [Securing docker daemon](https://github.com/mp-access/Course-Service/wiki/Securing-remote-docker-daemon)
+   - [Security](https://github.com/mp-access/Course-Service/wiki/Security)
    - [Release (Preparation) Tasks](https://github.com/mp-access/Course-Service/wiki/Release-Preparation)
