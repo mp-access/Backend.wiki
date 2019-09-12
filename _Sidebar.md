@@ -4,6 +4,7 @@
    - [Job Engine (JOBE)](https://github.com/mp-access/Course-Service/wiki/Job-Engine-(JOBE))
    - [Pub-Sub Mongo Style](https://github.com/mp-access/Course-Service/wiki/Publish-Subscribe-Mongo-Style)
    - [Fragebogen Course Author](https://github.com/mp-access/Course-Service/wiki/Course-Config-User-Study)
+   - [Adding a course repository](https://github.com/mp-access/Course-Service/wiki/Adding-a-new-repository)
    - [Private repositories](https://github.com/mp-access/Course-Service/wiki/Setting-up-a-private-repository)
    - [Security](https://github.com/mp-access/Course-Service/wiki/Security)
    - [Release (Preparation) Tasks](https://github.com/mp-access/Course-Service/wiki/Release-Preparation)
