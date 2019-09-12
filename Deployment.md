@@ -24,7 +24,7 @@ Add TLS certs for frontend
 
 
 Add docker certs for mutual auth
-Add files under `/etc/docker/`
+Add files under `./docker-certs`
 ```
 ca.pem
 cert.pem
