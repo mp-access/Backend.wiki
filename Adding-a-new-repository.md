@@ -1,6 +1,6 @@
 To add a new repository, first create the repo and **push at least 1 commit to it**
 
-Afterwards add the repository URL (for private repos use SSH) to `repository.json`.
+Afterwards add the repository URL (for private repos use SSH, see [Private repositories](https://github.com/mp-access/Course-Service/wiki/Setting-up-a-private-repository)) to `repository.json`.
 There are two ways to update the `repository.json`file:
 
 ## Directly on the server
