@@ -8,3 +8,4 @@
    - [Private repositories](https://github.com/mp-access/Course-Service/wiki/Setting-up-a-private-repository)
    - [Security](https://github.com/mp-access/Course-Service/wiki/Security)
    - [Basic docker commands](https://github.com/mp-access/Course-Service/wiki/Docker-compose-commands)
+   - [Fragebogen Student](https://github.com/mp-access/Course-Service/wiki/Fragebogen-Student)
