@@ -7,4 +7,4 @@
    - [Adding a course repository](https://github.com/mp-access/Course-Service/wiki/Adding-a-new-repository)
    - [Private repositories](https://github.com/mp-access/Course-Service/wiki/Setting-up-a-private-repository)
    - [Security](https://github.com/mp-access/Course-Service/wiki/Security)
-   - [Release (Preparation) Tasks](https://github.com/mp-access/Course-Service/wiki/Release-Preparation)
+   - [Basic docker commands](https://github.com/mp-access/Course-Service/wiki/Docker-compose-commands)
