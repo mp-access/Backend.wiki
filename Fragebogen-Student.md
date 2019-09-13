@@ -9,4 +9,13 @@
 - Was findest du gut?
 
 
+- How well did you get by on the website?
+- Can you explain what the template reset button does?
+- Can you explain the difference between test runs and submits?
+- Can you explain what the console output and the test output are?
+- Can you explain the difference between code and code snippets exercises?
+- Can you explain why some submissions are marked red?
+- Can you imagine solving the Info 1 exercises for one semester with this tool?
+- What disturbed you?
+- What do you like?
 
