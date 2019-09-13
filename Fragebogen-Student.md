@@ -1,3 +1,5 @@
+## Deutsch
+
 - Wie gut bist du auf der Webseite zurecht gekommen?
 - Kannst du erklären was der Template-Reset Button macht?
 - Kannst du den Unterschied von Testruns und Submits erklären?
@@ -9,6 +11,7 @@
 - Was findest du gut?
 
 
+## English
 - How well did you get by on the website?
 - Can you explain what the template reset button does?
 - Can you explain the difference between test runs and submits?
