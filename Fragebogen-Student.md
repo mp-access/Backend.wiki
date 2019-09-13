@@ -13,7 +13,7 @@
 
 
 ## English
-- How well did you get by on the website?
+- Could you navigate the website?
 - Can you explain what the template reset button does?
 - Can you explain the difference between test runs and submits?
 - Can you explain what the console output and the test output are?
