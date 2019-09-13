@@ -1,1 +1,7 @@
-dasdf
+- Wie gut bist du auf der Webseite zurecht gekommen?
+- Kannst du erklären was der Template-Reset Button macht?
+- Was ist der unterschied zwischen Testruns und Submits?
+- Verstehst du den Unterschied von Code und Codesnippets Übungen
+- Kannst du dir vorstellen ein Semester lang die Info 1 Übungen mit diesem Tool zu lösen?
+- Was findest du gut?
+- Was hat dich gestört?
