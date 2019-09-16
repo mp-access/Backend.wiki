@@ -16,7 +16,35 @@ Pull [mp-access/Infrastructure](https://github.com/mp-access/Infrastructure) rep
 git clone https://github.com/mp-access/Infrastructure.git
 ```
 
+### Env variables necessary
 Add `.env` file with env variables inside cloned `Infrastructure` repo
+
+```
+# Default environment variables
+# Docker will inject these variables in the docker-compose file.
+# These values will be overwritten if shell contains the same variables
+
+# Database credentials
+DB_USER=<postgres user>
+DB_PASSWORD=<postgres password>
+
+# Identity provider credentials
+KEYCLOAK_USER=<keycloak admin user>
+KEYCLOAK_PASSWORD=<keycloak admin password>
+KEYCLOAK_REALM=access
+AUTH_SERVER=https://info1-exercises.ifi.uzh.ch
+JWK_URI=http://keycloak:8080/auth/realms/access/protocol/openid-connect/certs
+
+# Mongo DB credentials
+MONGO_DB_NAME=<mongodb DB name>
+MONGO_DB_USER=<mongodb username>
+MONGO_DB_PASSWORD=<mongodb password>
+
+GITHUB_WEBHOOK_SECRET=<secret for github webhooks>
+GITLAB_WEBHOOK_SECRET=<secret for gitlab webhooks>
+
+DOCKER_WORKER_HOST=<location of docker worker host>
+```
 
 Add `nginx-logs` folder inside `Infrastructure` folder
 
