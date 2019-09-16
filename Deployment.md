@@ -1,14 +1,9 @@
-Check for updates
-```
-apt update & apt upgrade
-```
+# Deployment
 
-If got sh instead of bash
-```
-/bin/bash
-```
+**Disclaimer: this guide assumes that git & docker are installed**
 
-**Assuming git & docker is installed**
+
+## Pull repository to server
 
 Pull [mp-access/Infrastructure](https://github.com/mp-access/Infrastructure) repo
 
@@ -16,7 +11,7 @@ Pull [mp-access/Infrastructure](https://github.com/mp-access/Infrastructure) rep
 git clone https://github.com/mp-access/Infrastructure.git
 ```
 
-### Env variables necessary
+## Env variables
 Add `.env` file with env variables inside cloned `Infrastructure` repo
 
 ```
@@ -46,36 +41,35 @@ GITLAB_WEBHOOK_SECRET=<secret for gitlab webhooks>
 DOCKER_WORKER_HOST=<location of docker worker host>
 ```
 
-Add `nginx-logs` folder inside `Infrastructure` folder
+## Frontend TLS certificates
+Add TLS certificate chain + private key for frontend: 
+Check `docker-compose-prod.yml` to see where to put them on the host.
 
-Add TLS certs for frontend
+## Docker certificates
+Add the certificates that our backend needs to do mutual authentication with our docker worker.
+Check `docker-compose-prod.yml` to see where to put them on the host.
+At the moment under `./docker-certs`
 
-
-Add docker certs for mutual auth
-Add files under `./docker-certs`
 ```
 ca.pem
 cert.pem
 key.pem
 ```
 
+## SSH keys to pull from private repositories
 Add `.ssh` folder with ssh keys and config for private repos (see [Private repositories](https://github.com/mp-access/Course-Service/wiki/Setting-up-a-private-repository))
 ```
 mkdir ./.ssh
 ```
 
 
-TODO: Replace keycloak-prod.json with correct values for environment
-
-TODO: Configure keycloak for new environment
-
-Start containers
-```
-docker-compose up -d
-```
-
-
 ## Keycloak configuration
+
+Add custom themes (emails, login, etc.).
+Check the docker-compose file for the correct path. At the moment under:
+```
+./keycloak-themes/access:/opt/jboss/keycloak/themes/access
+```
 
 1. Create realm, e.g. `dev`. Make sure it is enabled.
 2. Clients -> create -> Client ID: `course-service`. Use openid-connect; Access Type `bearer-only`.
@@ -95,3 +89,22 @@ docker-compose up -d
 4. Mappers -> create -> `Groups`
 
 ![Screenshot 2019-09-12 23 42 20](https://user-images.githubusercontent.com/10435742/64823156-fd2f2400-d5b6-11e9-83b4-bfd484c183a6.png)
+
+
+## Frontend `keycloak.json`
+Frontend needs the correct `keycloak.json` file. This can be exported from keycloak after setting up the frontend application.
+
+## Create empty folders to hold DB data
+
+```
+mkdir -p ./volumes/mongodb
+mkdir -p ./volumes/postgres
+```
+
+## Start the application
+
+Start containers
+```
+docker-compose up -f docker-compose-prod.yml -d
+```
+
