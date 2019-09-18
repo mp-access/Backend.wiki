@@ -26,7 +26,7 @@ docker-compose restart course-service
 You can see the server logs with:
 
 ```
-docker-compose restart course-service
+docker-compose logs -f course-service
 ```
 
 ## Push to master
