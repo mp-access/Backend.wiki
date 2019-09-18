@@ -90,6 +90,12 @@ Check the docker-compose file for the correct path. At the moment under:
 
 ![Screenshot 2019-09-12 23 42 20](https://user-images.githubusercontent.com/10435742/64823156-fd2f2400-d5b6-11e9-83b4-bfd484c183a6.png)
 
+5. Set email limits
+
+<img width="955" alt="Screenshot 2019-09-18 10 20 46" src="https://user-images.githubusercontent.com/10435742/65130692-3aa01100-d9fe-11e9-8828-489749385baf.png">
+
+
+
 
 ## Frontend `keycloak.json`
 Frontend needs the correct `keycloak.json` file. This can be exported from keycloak after setting up the frontend application.
