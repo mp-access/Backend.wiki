@@ -52,3 +52,7 @@ Can view the overview of assignments
 - test all selection
 - test correct answer
 
+### Export
+As `assistant@test.uzh.ch` check if can export results from assignments overview.
+Check that results are correct.
+- User `dont-use-user-results-export@test.uzh.ch` should have no submissions -> check that there is any entry for each assignment and scores are `0`
