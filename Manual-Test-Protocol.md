@@ -18,6 +18,7 @@ Can view the overview of assignments
 ## Exercises
 - Check if `isDirty` modal works on all exercises
 - Check if using all attempts leads to not be able to submit again
+    - Last attempt should show a warning dialog
 
 ### Click on expired assignment
 - No exercise should be submittable
