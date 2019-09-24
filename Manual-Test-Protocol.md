@@ -16,7 +16,7 @@ Can view the overview of assignments
     - 1 not published
 
 ## Exercises
-- Check if isDirty modal works on all exercises
+- Check if `isDirty` modal works on all exercises
 - Check if using all attempts leads to not be able to submit again
 
 ### Click on expired assignment
@@ -29,8 +29,8 @@ Can view the overview of assignments
 - Check max scores corresponds to configuration
 
 #### Code & CodeSnippet exercises
-- test 'test run'
-- test submission
+- test `Test & Run`
+- test `Submit`
     - For submissions should receive points
 
 #### Text exercises
@@ -44,9 +44,11 @@ Can view the overview of assignments
 - test right answer
 
 #### Multiple choice exercises
-- test no selection
-- test 1 selection
-- test 2 selection
-- test 3 selection
+- test no option
+- test *first* option
+- test 1 option
+- test 2 options
+- test 3 options
 - test all selection
+- test correct answer
 
