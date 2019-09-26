@@ -28,9 +28,9 @@ docker-compose start postgres
 3. Restore from backup
 
 ```bash
-# ./scripts/restore-backups.sh <full or relative path to backup file>
+# ./scripts/restore-postgres-backups.sh <full or relative path to backup file>
 
-./scripts/restore-backups.sh backups/dump-2019-09-26_20_41_20.sql
+./scripts/restore-postgres-backups.sh backups/dump-2019-09-26_21_22_20.sql
 ```
 
 4. Restart keycloak
