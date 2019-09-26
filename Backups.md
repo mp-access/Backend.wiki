@@ -1,4 +1,4 @@
-# Postgres
+# Postgres
 
 To create a backup:
 ```bash
