@@ -1,6 +1,6 @@
 # Postgres
 
-To create a backup:
+## To create a backup:
 ```bash
 # ./scripts/backup-postgres.sh <backup filename prefix> <folder where to place backups>
 
@@ -8,7 +8,7 @@ To create a backup:
 ```
 
 
-To restore:
+## To restore:
 1. Stop postgres and keycloak
 ```bash
 docker-compose stop keycloak && docker-compose stop postgres
