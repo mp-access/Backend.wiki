@@ -1,6 +1,24 @@
+# MongoDB
+
+## Create backup
+```bash
+# ./scripts/backup-mongo.sh <backup filename prefix> <folder where to place backups>
+
+./scripts/backup-mongo.sh mongo backups/
+```
+
+
+## To restore from backup
+```bash
+# ./scripts/restore-mongo-backups.sh <Relative path to backup file>
+
+./scripts/restore-mongo-backups.sh backups/mongo-2019-09-27_21_16_04/
+```
+
+
 # Postgres
 
-## To create a backup:
+## To create a backup
 ```bash
 # ./scripts/backup-postgres.sh <backup filename prefix> <folder where to place backups>
 
@@ -28,7 +46,7 @@ docker-compose start postgres
 3. Restore from backup
 
 ```bash
-# ./scripts/restore-postgres-backups.sh <full or relative path to backup file>
+# ./scripts/restore-postgres-backups.sh <Relative path to backup file>
 
 ./scripts/restore-postgres-backups.sh backups/dump-2019-09-26_21_22_20.sql
 ```
