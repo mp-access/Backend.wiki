@@ -10,4 +10,5 @@
    - [Basic docker commands](https://github.com/mp-access/Course-Service/wiki/Docker-compose-commands)
    - [Fragebogen Student](https://github.com/mp-access/Course-Service/wiki/Fragebogen-Student)
    - [Deployment](https://github.com/mp-access/Course-Service/wiki/Deployment)
+   - [Backups](https://github.com/mp-access/Backend/wiki/Backups)
    - [Manual test](https://github.com/mp-access/Backend/wiki/Manual-Test-Protocol)
