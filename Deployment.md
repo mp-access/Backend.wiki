@@ -71,7 +71,7 @@ Check the docker-compose file for the correct path. At the moment under:
 ./keycloak-themes/access:/opt/jboss/keycloak/themes/access
 ```
 
-1. Create realm, e.g. `dev`. Make sure it is enabled.
+1. Create realm, e.g. `access`. Make sure it is enabled.
 2. Clients -> create -> Client ID: `course-service`. Use openid-connect; Access Type `bearer-only`.
 
 ![Screenshot 2019-09-12 23 38 49](https://user-images.githubusercontent.com/10435742/64822966-84c86300-d5b6-11e9-9891-90234d72b502.png)
