@@ -29,13 +29,7 @@ IMPORTANT NOTES:
    Donating to EFF:                    https://eff.org/donate-le
 
 ```
-4) Place into volume
-```bash
-cp fullchain1.pem server.crt
-cp privkey1.pem server.key
 
-docker cp <frontend-id>:/etc/letsencrypt/archive/<hostname>/ .
-```
 5) Move cert + key to nginx folder on host
 ```bash
 cd /etc/letsencrypt/archive/<hostname/
