@@ -48,6 +48,17 @@ DOCKER_WORKER_HOST=<location of docker worker host>
 mkdir backend-config && touch ./backend-config/repositories.json
 ```
 
+Example contents
+
+```
+{
+    "repositories": [
+	"https://github.com/mp-access/Template-Course",
+	"https://github.com/mp-access/Mock-Course"
+    ]
+}
+```
+
 ## Frontend TLS certificates
 Add TLS certificate chain + private key for frontend: 
 Check `docker-compose-prod.yml` to see where to put them on the host.
