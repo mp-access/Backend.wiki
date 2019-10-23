@@ -43,6 +43,11 @@ GITLAB_WEBHOOK_SECRET=<secret for gitlab webhooks>
 DOCKER_WORKER_HOST=<location of docker worker host>
 ```
 
+## Add `repositories.json`
+```
+mkdir backend-config && touch ./backend-config/repositories.json
+```
+
 ## Frontend TLS certificates
 Add TLS certificate chain + private key for frontend: 
 Check `docker-compose-prod.yml` to see where to put them on the host.
