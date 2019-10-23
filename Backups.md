@@ -37,6 +37,16 @@ docker-compose stop keycloak && docker-compose stop postgres
 rm -rf volumes/postgres/data/db/*
 ```
 
+### If no root access!
+2a. Remove any db files
+```bash
+docker-compose exec postgres bash
+rm -rf /var/lib/postgresql/data/*
+
+# Exit container ctrl+d
+docker-compose restart postgres
+```
+
 3. Restart postgres
 
 ```bash
@@ -55,3 +65,5 @@ docker-compose start postgres
 ```bash
 docker-compose start keycloak
 ```
+
+
