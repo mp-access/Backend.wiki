@@ -68,6 +68,11 @@ Example contents
 Add TLS certificate chain + private key for frontend: 
 Check `docker-compose-prod.yml` to see where to put them on the host.
 
+## Give correct permissions for `keycloak-prod.json`
+```bash
+chmod o+r frontend-config/*
+```
+
 ## Docker certificates
 Add the certificates that our backend needs to do mutual authentication with our docker worker.
 Check `docker-compose-prod.yml` to see where to put them on the host.
