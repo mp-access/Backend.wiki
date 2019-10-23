@@ -64,6 +64,12 @@ Add `.ssh` folder with ssh keys and config for private repos (see [Private repos
 mkdir ./.ssh
 ```
 
+## Create empty folders to hold DB data
+
+```
+mkdir -p ./volumes/mongodb
+mkdir -p ./volumes/postgres
+```
 
 ## Keycloak configuration
 
@@ -102,12 +108,6 @@ Check the docker-compose file for the correct path. At the moment under:
 ## Frontend `keycloak.json`
 Frontend needs the correct `keycloak.json` file. This can be exported from keycloak after setting up the frontend application.
 
-## Create empty folders to hold DB data
-
-```
-mkdir -p ./volumes/mongodb
-mkdir -p ./volumes/postgres
-```
 
 ## Start the application
 
