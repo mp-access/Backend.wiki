@@ -71,6 +71,13 @@ mkdir -p ./volumes/mongodb
 mkdir -p ./volumes/postgres
 ```
 
+## Start the application
+
+Start containers
+```
+docker-compose up -f docker-compose-prod.yml -d
+```
+
 ## Keycloak configuration
 
 Add custom themes (emails, login, etc.).
@@ -109,10 +116,4 @@ Check the docker-compose file for the correct path. At the moment under:
 Frontend needs the correct `keycloak.json` file. This can be exported from keycloak after setting up the frontend application.
 
 
-## Start the application
-
-Start containers
-```
-docker-compose up -f docker-compose-prod.yml -d
-```
 
