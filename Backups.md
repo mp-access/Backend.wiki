@@ -10,7 +10,12 @@
 
 ## To restore from backup
 ```bash
-# ./scripts/restore-mongo-backups.sh <Relative path to backup file>
+# ./scripts/restore-mongo-backups.sh <Relative path to backup file>. 
+# Expected structure inside backup folder mongo-xxx/access/
+# info1-mngr@inforecover-exercises:~/backup/mongodump/access$ ls -l
+# total 252256
+# -rw-r--r-- 1 ... ... 258302988 Oct 23 18:28 studentSubmissions.bson
+# -rw-r--r-- 1 ... ...       173 Oct 23 18:28 studentSubmissions.metadata.json
 
 ./scripts/restore-mongo-backups.sh backups/mongo-2019-09-27_21_16_04/
 ```
