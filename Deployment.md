@@ -1,6 +1,7 @@
 # Deployment
 
 **Disclaimer: this guide assumes that git & docker are installed.**
+
 **All commands are relative to Infrastructure/docker-compose-prod.yml**
 
 
