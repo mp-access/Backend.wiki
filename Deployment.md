@@ -75,7 +75,7 @@ mkdir -p ./volumes/postgres
 
 Start containers
 ```
-docker-compose up -f docker-compose-prod.yml -d
+docker-compose -f docker-compose-prod.yml up -d
 ```
 
 ## Keycloak configuration
