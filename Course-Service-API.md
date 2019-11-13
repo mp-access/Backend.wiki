@@ -1,8 +1,18 @@
+# All Requests
+
+/api/courses/<br>
+/api/courses/`{courseId}`<br>
+/api/courses/`{courseId}`/assignments/`{assignmentId}`<br>
+/api/exercises/`{exerciseId}`<br>
+/api/exercises/`{exerciseId}`/files/`{fileId}`<br>
+
+<hr>
+
 # Course
 **REQUEST**
 
 /api/courses/<br>
-/api/courses/_{courseId}_
+/api/courses/`{courseId}`
 
 **RESPONSE**
 
