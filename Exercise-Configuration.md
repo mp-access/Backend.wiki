@@ -23,3 +23,28 @@ Here are the possible json values;
 | `rounding.strategy`     | [`ROUND`, `CEILING`, `FLOOR`] | `ROUND` | false                                                    | false    | How should the score be rounded                                                                            |
 | `rounding.steps`     | Integer      | 4 | false                                                    | false    | In how many pieces should a point be devided (4 => 0, 0.25, 0.5, 0.75, 1)                                                                       |
 
+
+
+<hr>
+
+## Example config for a Code Exercise
+
+```
+{
+    "title": "UZH Airlines",
+    "type":"code",
+    "language":"python",
+    "maxSubmits": 3,
+    "maxScore": 10,
+    "rounding": {
+        "strategy": "FLOOR",
+        "steps": "2"
+    },
+    "executionLimits": {
+        "memory": "64",
+        "cpuCores": "1",
+        "timeout": "10000",
+        "networking": true
+    }
+}
+```
