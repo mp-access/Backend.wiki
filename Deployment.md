@@ -135,8 +135,9 @@ Check the docker-compose file for the correct path. At the moment under:
 
 <img width="955" alt="Screenshot 2019-09-18 10 20 46" src="https://user-images.githubusercontent.com/10435742/65130692-3aa01100-d9fe-11e9-8828-489749385baf.png">
 
-
-
+(6. Set realm role for analytics)
+1. Add a realm-wide role called `access_admin`. 
+2. For each group which should have access, add the realm role.
 
 ## Frontend `keycloak.json`
 Frontend needs the correct `keycloak.json` file. This can be exported from keycloak after setting up the frontend application.
