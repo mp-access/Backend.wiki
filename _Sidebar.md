@@ -1,4 +1,8 @@
 - [Home](https://github.com/mp-access/Course-Service/wiki)
+- Configuration
+    - [Course Configuration]
+    - [Assignment Configuration]
+    - [Exercise Configuration](https://github.com/mp-access/Backend/wiki/Exercise-Configuration)
 - Concepts
    - [Course Service API](https://github.com/mp-access/Course-Service/wiki/Course-Service-API)
    - [Job Engine (JOBE)](https://github.com/mp-access/Course-Service/wiki/Job-Engine-(JOBE))
