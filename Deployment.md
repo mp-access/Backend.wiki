@@ -40,6 +40,8 @@ MONGO_DB_PASSWORD=<mongodb password>
 GITHUB_WEBHOOK_SECRET=<secret for github webhooks>
 GITLAB_WEBHOOK_SECRET=<secret for gitlab webhooks>
 
+NGINX_CONF=conf-prod.nginx
+
 DOCKER_WORKER_HOST=<location of docker worker host>
 ```
 
