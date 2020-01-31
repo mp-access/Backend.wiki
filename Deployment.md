@@ -47,12 +47,6 @@ DOCKER_WORKER_HOST=<location of docker worker host>
 ```
 mkdir backend-config && touch ./backend-config/repositories.json
 ```
-
-## Add logs folder
-```
-mkdir ./logs
-```
-
 Example contents
 
 ```
@@ -62,6 +56,11 @@ Example contents
 	"https://github.com/mp-access/Mock-Course"
     ]
 }
+```
+
+## Add logs folder
+```
+mkdir ./logs
 ```
 
 ## Frontend TLS certificates
