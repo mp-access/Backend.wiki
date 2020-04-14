@@ -3,7 +3,7 @@
 ```bash
 docker-compose exec frontend sh
 apk add certbot certbot-nginx
-certbot certonly --nginx
+certbot certonly --nginx --register-unsafely-without-email --agree-tos -d alpm.io
 ```
 
 2) Accept, set hostname, etc
