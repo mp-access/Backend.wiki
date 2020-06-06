@@ -1,1 +1,1 @@
-Welcome to the Course-Service wiki!
+The Wiki was moved to [Gitbook](https://mp-access.gitbook.io/access/)
