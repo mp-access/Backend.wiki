@@ -31,3 +31,12 @@ docker-compose logs -f course-service
 
 ## Push to master
 Update and push the `repository.json` https://github.com/mp-access/Course-Service/blob/master/src/main/resources/repositories.json, CI/CD will then deploy the newer version (takes longer)
+
+
+## Webhooks
+In order to auto-deploy changes to a course, we need to configure a webhook.
+
+For Github:
+`Settings -> Webhooks -> Add webhook`
+As payload URL: <server url>/courses/update/github
+Set Content type: `application/json`
