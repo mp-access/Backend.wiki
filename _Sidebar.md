@@ -18,3 +18,4 @@
    - [Manual test](https://github.com/mp-access/Backend/wiki/Manual-Test-Protocol)
    - [User Migration](https://github.com/mp-access/Backend/wiki/User-Account-Migration)
    - [DB Indexes](https://github.com/mp-access/Backend/wiki/DB-Indexes)
+   - [Testing Webhooks](https://github.com/mp-access/Backend/wiki/Webhooks)
