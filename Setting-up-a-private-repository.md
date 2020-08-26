@@ -27,3 +27,6 @@ Host gitlab.com
 ## On Gitlab
 From private repository on Gitlab:
 `Settings -> Repository -> Deploy Keys (collapse)` -> Give a title to the key and paste contents of `id_gitlab.pub`
+
+## On Github
+`Settings -> Deploy Keys -> Add Deploy keys` -> Give a title to the key and paste contents of pub key
