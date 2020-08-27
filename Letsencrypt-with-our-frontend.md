@@ -40,3 +40,6 @@ mv server.key /etc/ssl/info1/server.key
 ```
 
 6) Restart server
+
+
+*See also: https://geko.cloud/nginx-and-ssl-with-certbot-in-docker-alpine/*
