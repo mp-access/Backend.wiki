@@ -1,5 +1,8 @@
 # Webhooks
 
+* Ngrok (requires account): https://ngrok.com/download
+* Smee: https://smee.io/
+
 ## Testing Webhooks locally
 
 Install ngrok: https://ngrok.com/download
